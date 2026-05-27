@@ -1,0 +1,10 @@
+# Program to convert a decimal number into binary
+
+# Taking input from the user
+decimal = int(input("Enter a decimal number: "))
+
+# Converting decimal to binary
+binary = bin(decimal)
+
+# Displaying the result
+print("Binary value is:", binary[2:])
